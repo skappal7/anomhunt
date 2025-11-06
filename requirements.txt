@@ -1,0 +1,9 @@
+nicegui
+pandas
+numpy
+duckdb
+pyarrow
+scikit-learn
+plotly
+reportlab
+openpyxl
